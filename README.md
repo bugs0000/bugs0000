@@ -1,7 +1,8 @@
 - 👋 Hi, I’m bugs
 - Message me here or email me at bugshavefeelerstoo@gmail.com.
 
-Thanks for reading my super interesting about me page. I'm looking for something to work on! Feel free to get in touch if you've got a project that needs an extra hand. 
+
+I spend my excess Codex usage each week contributing to any open source projects. If your project needs help feel free to reach out to me. 
 
 
 <!---
