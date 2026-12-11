@@ -1,5 +1,5 @@
 - 👋 Hi, I’m bugs
-- 📫 How to reach me? Easy. Message me here or email me at bugshavefeelerstoo@gmail.com. I also have discord and telegram, message me for those handles.
+- Message me here or email me at bugshavefeelerstoo@gmail.com.
 
 Thanks for reading my super interesting about me page. I'm looking for something to work on! Feel free to get in touch if you've got a project that needs an extra hand. 
 
